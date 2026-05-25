@@ -57,7 +57,7 @@ The goal is to answer real business questions about league competitiveness, play
 ```
 european-soccer-sql-analytics/
 │
-├──Queries   ← Main analytics files
+├──Queries                                  ← Main analytics files
 ├── README.md                               ← This file
 └── database.sqlite                         ← Source database (download from Kaggle)
 ```
